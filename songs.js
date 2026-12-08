@@ -431,6 +431,11 @@ window.SONGS=[
   "artist": "NWA"
  },
  {
+  "file": "songs/Onyx%20-%20Slam%20(Clean).mp3",
+  "title": "Slam (Clean)",
+  "artist": "Onyx"
+ },
+ {
   "file": "songs/Ozzy%20Osbourne%20-%20Crazy%20Train.mp3",
   "title": "Crazy Train",
   "artist": "Ozzy Osbourne"

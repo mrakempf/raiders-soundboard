@@ -66,6 +66,7 @@ window.PLAYLISTS=[
    "songs/Miguel%20-%20Sky%20Walker.mp3",
    "songs/Mustard%20-%20Ballin'%20(ft.%20Roddy%20Ricch).mp3",
    "songs/NWA%20-%20Express%20Yourself.mp3",
+   "songs/Onyx%20-%20Slam%20(Clean).mp3",
    "songs/Polo%20G%20-%20Martin%20%26%20Gina.mp3",
    "songs/Pop%20Smoke%20-%20Dior.mp3",
    "songs/Pop%20Smoke%20%26%20Lil%20Tjay%20-%20Mood%20Swings.mp3",
